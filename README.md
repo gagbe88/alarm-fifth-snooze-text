@@ -12,4 +12,4 @@ An entry for the make.fun contest The Funniest One Line Text From Your Alarm Clo
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
 ```
 
-The script writes the line plus a newline to `entry.txt` and prints it. The line is 113 characters, inside the required range.
+The script writes the line plus a newline to `entry.txt` and prints it. The line is 137 characters, inside the required range.

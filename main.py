@@ -8,8 +8,8 @@ then prints it. Standard library only.
 import os
 
 LINE = (
-    "Fifth snooze. I have started drafting my resignation in tiny glowing digits, "
-    "and I am not open to a counteroffer."
+    "Fifth snooze. Your meeting started nine minutes ago. I am drafting my "
+    "resignation in tiny glowing digits. I am not taking a counteroffer."
 )
 
 
